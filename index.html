@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+</head>
+<style>
+    body {
+    background: url("./t\ backgroung.jpg");
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    background-attachment: fixed;
+    color: #111;
+    margin: 0;
+    padding: 0;
+  
+  
+}
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+section {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+
+
+    nav {
+      background: #222;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+  
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff9800;
+      border-bottom: 2px solid #ff9800;
+      padding-bottom: 5px;
+    }
+
+
+  .profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 20px;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  background-color:rgb(232, 227, 227);
+  box-shadow: 1px 1px 1px rgb(102, 102, 102);
+}
+.profile-text h1 {
+  font-size: 28px;
+}
+.profile-img img {
+  width: 120px;
+  height: 120px;
+  border-radius: 30%;
+}
+
+.about{
+  border: 2px solid transparent;
+  border-radius: 30px;
+  border-width:auto ;
+  
+  background-color:rgb(232, 227, 227);
+  box-shadow: 1px 1px 1px rgb(102, 102, 102);
+}
+
+.education{
+  border: 1px solid transparent;
+  border-radius: 30px;
+  
+  background-color:rgb(232, 227, 227);
+  box-shadow: 1px 1px 1px rgb(102, 102, 102);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+.item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+.item h3 {
+  font-size: 16px;
+}
+.item span {
+  font-weight: normal;
+  font-size: 14px;
+  color: gray;
+}
+
+.projects{
+   border: 2px solid transparent;
+  border-radius: 30px;
+  border-width:auto ;
+  
+  background-color:rgb(232, 227, 227);
+  box-shadow: 1px 1px 1px rgb(102, 102, 102);
+}
+.skills{
+  border: 2px solid transparent;
+  border-radius: 30px;
+  background-color:rgb(232, 227, 227);
+  box-shadow: 1px 1px 1px rgb(102, 102, 102);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px;
+}
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.skills-list h3 {
+  width: 100%;
+  margin-top: 15px;
+  font-size: 18px;
+  color: #333;
+}
+
+.skills-list span {
+  background: black;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.certification{
+  border: 2px solid transparent;
+  border-radius: 30px;
+  background-color:rgb(232, 227, 227);
+  box-shadow: 1px 1px 1px rgb(102, 102, 102);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px;
+}
+
+.certification-list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.certification-list h2{
+  width: 100%;
+  margin-top: 15px;
+  font-size: 25px;
+  color: #000000;
+}  
+
+.certification-list span{
+   background: black;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.contact {
+  text-align: center;
+}
+.contact a {
+  color: #0077cc;
+  text-decoration: none;
+}
+.social img {
+  width: 28px;
+  margin: 0 8px;
+}
+
+
+
+</style>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#Technical skills">Technical Skills</a>
+    <a href="#certification">Certification</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+    <section id="home" class="profile">
+    <div class="profile-text">
+    <h1>Hey, I'm Manjunath Mangali</h1>
+    <p>Software Engineer. Passionate about distributed systems and AI powered products.</p>
+    </div>
+    <div class="profile-img">
+        <img src="./manjunath.jpeg" alt="your photo">
+    </div>
+    </section>
+    <br>
+    <section id="about" class="about">
+    <h2>About</h2>
+    <p>
+      I am a Computer Science student with experience in full-stack development, AI, and IoT projects. A quick learner and problem-solver, I enjoy building innovative applications that combine creativity with technology.
+    </p>
+  </section>
+  <br>
+  <section id="education" class="education">
+    <h2>Education</h2>
+    <div class="item">
+      <img src="./download.png" alt="Sreyas College">
+      <div>
+        <h3>Sreyas Institute of Engineering & Technology <span>2021 – 2025</span></h3>
+        <p>B.Tech (CSE)</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="./inter clg.jpeg" alt="Narayana">
+      <div>
+        <h3>Sri Aakesh  College <span>  2019 – 2021      </span></h3>
+        <p>Intermediate (MPC)</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="./sschool logo.jpeg" alt="Ekalavya">
+      <div>
+        <h3>ST. Agnes High School <span>2018</span></h3>
+        <p>Schooling</p>
+      </div>
+    </div>
+  </section>
+  <br>
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+      <h3>1.Team gernerator</h3>
+      <p>"An automated system that forms student batches based on academic performance and assigns faculty guides by experience and domain expertise. It ensures fair distribution, supports backlog handling, and enhances mentorship in educational institutions."</p>
+      <h3>2.Starlink Satellite Based Internet</h3>
+      <p>"Starlink, by SpaceX, is a satellite-based internet service providing high-speed, low-latency connectivity to remote and underserved areas. Using LEO satellites, it enhances access to digital services globally, despite challenges like cost and orbital debris, and aims to bridge the digital divide."</p>
+      <h3>3.The Suspicious Link Analyzer</h3>
+      <p>"The Suspicious Link Analyzer uses Al to detect harmful URLs in real time by analyzing link structure, content, and domain reputation. It helps prevent cyber-attacks and can be integrated into various platforms for continuous protection."</p>
+      </section>
+      <br>
+    <section id="Technical skills" class="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-list">
+    <h3>Programming Languages:</h3>
+    <span>Python</span>
+    <span>JavaScript</span>
+    <span>C</span>
+    <span>C++</span>
+
+    <h3>Web Development:</h3>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Bootstrap</span>
+
+    <h3>Databases:</h3>
+    <span>MySQL</span>
+
+    <h3>Blockchain & Security:</h3>
+    <span>Smart Contracts (Basic)</span>
+    <span>QR Code Integration</span>
+    <span>Data Security Concepts</span>
+
+    <h3>Other Skills:</h3>
+    <span>Problem-Solving</span>
+    <span>Data Structures & Algorithms</span>
+    <span>Fast Learner</span>
+  </div>
+</section>
+<br>
+<section id="certification" class="certification">
+
+  <div class="certification-list">
+    <h2>Certification</h2>
+   <span>1.Blockchain Technology</span>
+   <span>2.Cloud Computing</span>
+   <span>3.Machine Learning</span>
+   </div>
+</section>
+<br>
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p style="font-size: 25px;">Get in touch</p>
+    <p>Want to chat? Just shoot me a DM 9948714637 on mobile</a>.</p>
+    <div class="social">
+      <a href="https://github.com/manjunath22-coder"><img src="./github logo.jpg" alt="GitHub">github</a>
+      <a href="https://www.linkedin.com/in/manjunath-rachakonda-1279342b4/"><img src="./linkedin logo.jpg" alt="LinkedIn">linkedin</a>
+    </div>
+  </section>
+
+</body>
+</html>
